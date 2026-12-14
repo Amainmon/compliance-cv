@@ -378,21 +378,51 @@ a { color: inherit; text-decoration: none; }
 
 .competency-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 7px;
 }
 
-.competency-grid span {
-  min-height: 38px;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  padding: 6px;
+.competency-card {
+  min-height: 90px;
+  padding: 8px 10px;
   border: 1px solid var(--line);
   background: var(--white);
+}
+
+.competency-card h3 {
+  margin: 0 0 5px;
+  color: var(--navy);
+  font-size: 8px;
+  letter-spacing: .02em;
+}
+
+[data-theme="dark"] .competency-card h3 { color: #edf3f7; }
+
+.competency-card ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.competency-card li {
+  position: relative;
+  padding-left: 7px;
   color: var(--text);
-  font-size: 7.5px;
-  font-weight: 700;
+  font-size: 6.8px;
+  line-height: 1.35;
+}
+
+.competency-card li::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 2px;
+  height: 2px;
+  background: var(--gold);
 }
 
 .compliance-grid {

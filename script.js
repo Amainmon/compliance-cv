@@ -83,7 +83,7 @@ const translations = {
       "Бизнес, техникийн багуудтай хамтран үйл ажиллагааны асуудлыг шийдвэрлэх."
     ],
     competencies: "Гол ур чадвар",
-    compliance: "Комплаенсийн мэдлэг",
+    compliance: "Комплаенс & Судалж буй мэдлэг",
     objective: "Карьерын зорилго",
     objectiveText: "Банкны үйл ажиллагааны туршлага, аналитик чадвар, өгөгдлийн сангийн мэдлэгээ ашиглан AML/CFT хяналт, санхүүгийн гэмт хэргээс урьдчилан сэргийлэх, харилцагчийг зохих ёсоор таньж мэдэх, санкцын хяналт болон банкны дотоод комплаенсийг сайжруулах чиглэлээр амжилттай, тогтвортой карьераа байгуулна.",
     theme: "Өнгө солих"
@@ -126,7 +126,7 @@ const translations = {
       "Collaborate with business and technical departments to resolve operational issues."
     ],
     competencies: "Key Competencies",
-    compliance: "Compliance Knowledge",
+    compliance: "Compliance & Learning Knowledge",
     objective: "Career Objective",
     objectiveText: "To build a long-term career in banking compliance and risk management by applying banking operations experience, analytical skills, and database knowledge to AML/CFT controls, financial crime prevention, customer due diligence, sanctions screening, and operational compliance improvement.",
     theme: "Toggle theme"
@@ -169,7 +169,7 @@ const translations = {
       "업무 부서 및 기술 부서와 협력하여 운영 이슈를 해결합니다."
     ],
     competencies: "핵심 역량",
-    compliance: "컴플라이언스 지식",
+    compliance: "컴플라이언스 및 학습 지식",
     objective: "커리어 목표",
     objectiveText: "은행 운영 경험, 분석 역량 및 데이터베이스 지식을 활용하여 AML/CFT 통제, 금융 범죄 예방, 고객 실사, 제재 심사 및 운영 컴플라이언스 개선 분야에서 장기적인 은행 컴플라이언스 및 리스크 관리 커리어를 구축하고자 합니다.",
     theme: "테마 변경"
@@ -237,12 +237,32 @@ function applyLanguage(language) {
   });
   document.querySelector(".objective-section p").textContent = text.objectiveText;
 
-  const competencyLabels = language === "mn"
-    ? ["Банкны үйл ажиллагаа", "Дижитал банк", "Бизнесийн шинжилгээ", "Oracle SQL", "Өгөгдлийн сангийн дүн шинжилгээ", "Програм хангамжийн тест", "Үйл ажиллагааны эрсдэл", "Шаардлага шинжилгээ"]
+  const competencyCards = language === "mn"
+    ? [
+        ["Банк ба санхүүгийн үйлчилгээ", ["Банкны үйл ажиллагаа", "Дижитал банкны процесс", "Санхүүгийн бүтээгдэхүүний мэдлэг", "Харилцагчийн бүртгэл", "Дансны удирдлага"]],
+        ["Техникийн ба аналитик ур чадвар", ["Oracle SQL ба өгөгдлийн сангийн шинжилгээ", "API тест", "Системийн интеграцийн тест", "Hүлээн авах тест (UAT)", "Бизнесийн шаардлага шинжилгээ", "Үндсэн шалтгааны шинжилгээ"]],
+        ["Эрсдэл ба комплаенс", ["Үйл ажиллагааны эрсдэл тодорхойлох", "Дотоод хяналтын ойлголт", "Гүйлгээний зөвшөөрлийн хяналт", "Харилцагчийг таньж мэдэх (CDD)", "Харилцагчийг таних (KYC)", "Мөнгө угаалт & терроризмыг санхүүжүүлэх (AML/CFT)"]],
+        ["Мэргэжлийн ур чадвар", ["Аналитик сэтгэлгээ", "Асуудал шийдвэрлэх", "Шүүмжлэлтэй сэтгэлгээ", "Нарийвчлалд анхаарах", "Олон хэлтэст хамтран ажиллах", "Техникийн баримтжуулалт", "Процессийн сайжруулалт"]]
+      ]
     : language === "ko"
-      ? ["은행 운영", "디지털 뱅킹", "비즈니스 분석", "Oracle SQL", "데이터베이스 분석", "소프트웨어 테스트", "운영 리스크", "요구사항 분석"]
-      : ["Banking Operations", "Digital Banking", "Business Analysis", "Oracle SQL", "Database Analysis", "Software Testing", "Operational Risk", "Requirements Analysis"];
-  document.querySelectorAll(".competency-grid span").forEach((item, index) => item.textContent = competencyLabels[index]);
+      ? [
+        ["은행 및 금융 서비스", ["은행 업무", "디지털 뱅킹 프로세스", "금융 상품 지식", "고객 온보딩", "계좌 관리"]],
+        ["기술 및 분석 역량", ["Oracle SQL 및 데이터베이스 분석", "API 테스트", "시스템 통합 테스트", "사용자 승인 테스트(UAT)", "비즈니스 요구사항 분석", "근본 원인 분석"]],
+        ["리스크 및 컴플라이언스", ["운영 리스크 식별", "내부 통제 이해", "거래 승인 통제", "고객 실사(CDD)", "고객 신원 확인(KYC)", "자금세탁방지 및 테러자금조달방지(AML/CFT)"]],
+        ["전문 역량", ["분석적 사고", "문제 해결", "비판적 사고", "세부 사항 주의", "부서 간 협업", "기술 문서 작성", "프로세스 개선"]]
+      ]
+      : [
+        ["Banking & Financial Services", ["Banking Operations", "Digital Banking Processes", "Financial Product Knowledge", "Customer Onboarding", "Account Management"]],
+        ["Technical & Analytical Skills", ["Oracle SQL & Database Analysis", "API Testing", "System Integration Testing", "User Acceptance Testing (UAT)", "Business Requirements Analysis", "Root Cause Analysis"]],
+        ["Risk & Compliance", ["Operational Risk Identification", "Internal Control Awareness", "Transaction Authorization Controls", "Customer Due Diligence (CDD)", "Know Your Customer (KYC)", "Anti-Money Laundering (AML/CFT)"]],
+        ["Professional Skills", ["Analytical Thinking", "Problem-Solving", "Critical Thinking", "Attention to Detail", "Cross-functional Collaboration", "Technical Documentation", "Process Improvement"]]
+      ];
+  document.querySelectorAll(".competency-card").forEach((card, cardIndex) => {
+    card.querySelector("h3").textContent = competencyCards[cardIndex][0];
+    card.querySelectorAll("li").forEach((item, itemIndex) => {
+      item.textContent = competencyCards[cardIndex][1][itemIndex];
+    });
+  });
 
   const complianceLabels = [
     language === "mn" ? "Мөнгө угаахыг хориглох (AML)" : language === "ko" ? "자금세탁방지 (AML)" : "Anti-Money Laundering (AML)",
