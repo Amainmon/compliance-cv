@@ -1,34 +1,44 @@
-const revealObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.12 }
-);
+// Initialize Lucide icons after the page loads.
+if (window.lucide) {
+  window.lucide.createIcons({
+    attrs: {
+      "stroke-width": 1.6
+    }
+  });
+}
 
-document.querySelectorAll(".reveal").forEach((element) => {
-  revealObserver.observe(element);
+// Print the A4 CV to PDF using the browser print dialog.
+document.getElementById("downloadPdf").addEventListener("click", () => {
+  window.print();
 });
 
-const sections = document.querySelectorAll("main section[id]");
-const navLinks = document.querySelectorAll(".nav-link");
+// Optional light/dark preview mode. PDF printing always uses the white theme.
+const themeToggle = document.getElementById("themeToggle");
+const savedTheme = localStorage.getItem("cv-theme");
 
-const navObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      navLinks.forEach((link) => {
-        link.classList.toggle("active", link.hash === `#${entry.target.id}`);
-      });
+if (savedTheme === "dark") {
+  document.documentElement.dataset.theme = "dark";
+  updateThemeIcon("sun");
+}
+
+themeToggle.addEventListener("click", () => {
+  const isDark = document.documentElement.dataset.theme === "dark";
+  if (isDark) {
+    delete document.documentElement.dataset.theme;
+    localStorage.setItem("cv-theme", "light");
+    updateThemeIcon("moon");
+  } else {
+    document.documentElement.dataset.theme = "dark";
+    localStorage.setItem("cv-theme", "dark");
+    updateThemeIcon("sun");
+  }
+});
+
+function updateThemeIcon(iconName) {
+  themeToggle.innerHTML = `<i data-lucide="${iconName}"></i>`;
+  if (window.lucide) {
+    window.lucide.createIcons({
+      attrs: { "stroke-width": 1.6 }
     });
-  },
-  { rootMargin: "-40% 0px -55%", threshold: 0 }
-);
-
-sections.forEach((section) => navObserver.observe(section));
-
-document.getElementById("printButton").addEventListener("click", () => window.print());
+  }
+}

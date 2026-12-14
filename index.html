@@ -1,219 +1,206 @@
 <!doctype html>
-<html lang="mn">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Гансүх Гантулга - Banking operations and compliance professional">
-  <title>Гансүх Гантулга | Banking & Compliance</title>
+  <meta name="description" content="Professional CV of Gansukh Gantulga — banking operations and compliance professional.">
+  <title>Gansukh Gantulga | Banking &amp; Compliance</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <aside class="sidebar">
-    <a class="brand" href="#top" aria-label="Нүүр хуудас">
-      <span class="brand-mark">GG</span>
-      <span class="brand-name">Гансүх Гантулга</span>
-    </a>
+  <div class="toolbar no-print">
+    <button class="toolbar-button" id="themeToggle" type="button" aria-label="Toggle theme">
+      <i data-lucide="moon"></i>
+    </button>
+    <button class="download-button" id="downloadPdf" type="button">
+      <i data-lucide="download"></i>
+      Download PDF
+    </button>
+  </div>
 
-    <nav class="nav" aria-label="Үндсэн цэс">
-      <a class="nav-link active" href="#top"><span>01</span>Нүүр</a>
-      <a class="nav-link" href="#experience"><span>02</span>Туршлага</a>
-      <a class="nav-link" href="#skills"><span>03</span>Чадвар</a>
-      <a class="nav-link" href="#compliance"><span>04</span>Комплаенс</a>
-      <a class="nav-link" href="#education"><span>05</span>Боловсрол</a>
-    </nav>
+  <article class="cv-shell">
+    <aside class="sidebar">
+      <div class="profile">
+        <div class="profile-photo" role="img" aria-label="Professional profile photo placeholder">
+          <!-- Replace this element or add an <img> here when a professional photo is available. -->
+          <span>GG</span>
+        </div>
+        <h1>Gansukh<br>Gantulga</h1>
+        <p class="title">Digital Banking &amp; Compliance Professional</p>
+      </div>
 
-    <div class="sidebar-footer">
-      <p>Улаанбаатар, Монгол</p>
-      <a href="mailto:amainmoncap@gmail.com">amainmoncap@gmail.com</a>
-      <a href="tel:+97699225733">+976 9922 5733</a>
-    </div>
-  </aside>
+      <section class="sidebar-section contact-section">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li>
+            <i data-lucide="map-pin"></i>
+            <span><small>Location</small>Ulaanbaatar, Mongolia</span>
+          </li>
+          <li>
+            <i data-lucide="mail"></i>
+            <a href="mailto:amainmoncap@gmail.com"><small>Email</small>amainmoncap@gmail.com</a>
+          </li>
+          <li>
+            <i data-lucide="phone"></i>
+            <a href="tel:+97699225733"><small>Phone</small>+976 9922 5733</a>
+          </li>
+          <li>
+            <i data-lucide="linkedin"></i>
+            <a href="#" aria-label="LinkedIn profile placeholder"><small>LinkedIn</small>Add your LinkedIn URL</a>
+          </li>
+          <li>
+            <i data-lucide="github"></i>
+            <a href="https://github.com/Amainmon" target="_blank" rel="noreferrer"><small>GitHub</small>github.com/Amainmon</a>
+          </li>
+        </ul>
+      </section>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-grid">
-        <div class="hero-copy reveal">
-          <p class="availability"><span></span> Open to compliance opportunities</p>
-          <p class="eyebrow">Banking operations · Digital banking</p>
-          <h1>Гансүх<br><em>Гантулга</em></h1>
-          <p class="hero-summary">
-            Дижитал банкны системийн үйл ажиллагаа, хэрэглэгчийн үйлчилгээний урсгал,
-            өгөгдлийн дүн шинжилгээ болон комплаенсийн үндэслэлд суурилсан практик туршлагатай.
-          </p>
-          <div class="hero-stats">
-            <div><strong>2022</strong><span>Ажлын эхлэл</span></div>
-            <div><strong>AML</strong><span>Комплаенс чиглэл</span></div>
-            <div><strong>SQL</strong><span>Өгөгдлийн дүн</span></div>
+      <section class="sidebar-section">
+        <h2>Technical Skills</h2>
+        <div class="skill-bars">
+          <div class="skill">
+            <div><span>Oracle SQL</span><small>Advanced</small></div>
+            <div class="bar"><span style="--level:85%"></span></div>
           </div>
-          <div class="hero-actions">
-            <a class="button button-primary" href="mailto:amainmoncap@gmail.com">Холбоо барих <span>↗</span></a>
-            <a class="button button-secondary" href="#experience">Туршлага харах</a>
+          <div class="skill">
+            <div><span>Data Analysis</span><small>Advanced</small></div>
+            <div class="bar"><span style="--level:78%"></span></div>
+          </div>
+          <div class="skill">
+            <div><span>Business Analysis</span><small>Advanced</small></div>
+            <div class="bar"><span style="--level:82%"></span></div>
+          </div>
+          <div class="skill">
+            <div><span>Software Testing</span><small>Intermediate</small></div>
+            <div class="bar"><span style="--level:72%"></span></div>
           </div>
         </div>
+      </section>
 
-        <div class="hero-panel reveal">
-          <div class="terminal">
-            <div class="terminal-bar">
-              <div class="terminal-dots"><span></span><span></span><span></span></div>
-              <span>profile.mongolia</span>
+      <section class="sidebar-section">
+        <h2>Languages</h2>
+        <div class="language-list">
+          <div><span>Mongolian</span><small>Native</small></div>
+          <div><span>English</span><small>Intermediate</small></div>
+        </div>
+      </section>
+
+      <section class="sidebar-section sidebar-education">
+        <h2>Education</h2>
+        <div class="education-mini">
+          <span class="education-year">2018 — 2022</span>
+          <strong>Bachelor's Degree</strong>
+          <p>Financial Management</p>
+          <small>Otgon-Tenger University</small>
+        </div>
+      </section>
+    </aside>
+
+    <main class="main-content">
+      <header class="cv-header">
+        <div>
+          <p>Curriculum Vitae</p>
+          <span>Banking · Financial Services · Compliance</span>
+        </div>
+        <div class="header-mark">CV</div>
+      </header>
+
+      <section class="content-section summary-section">
+        <div class="section-heading">
+          <span>01</span>
+          <h2>Professional Summary</h2>
+        </div>
+        <p>
+          Banking professional with practical experience in digital banking operations, system
+          improvement, business requirements analysis, software testing, operational controls,
+          and database analysis. Holds a Bachelor's degree in Financial Management and brings
+          analytical thinking and a strong understanding of banking products, customer onboarding,
+          transaction authorization, and access control processes.
+        </p>
+        <p>
+          Seeking to develop a professional career in banking compliance, financial crime prevention,
+          risk management, AML/CFT, KYC/CDD, sanctions screening, and suspicious transaction monitoring.
+        </p>
+      </section>
+
+      <section class="content-section experience-section">
+        <div class="section-heading">
+          <span>02</span>
+          <h2>Professional Experience</h2>
+        </div>
+
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <p class="company">Capitron Bank</p>
+              <h3>Digital Banking Operations &amp; Development</h3>
             </div>
-            <div class="terminal-body">
-              <p><span class="prompt">01</span> <span class="code-key">name</span> = <span class="code-value">"Гансүх Гантулга"</span></p>
-              <p><span class="prompt">02</span> <span class="code-key">role</span> = <span class="code-value">"Digital Banking"</span></p>
-              <p><span class="prompt">03</span> <span class="code-key">focus</span> = [<span class="code-value">"AML", "CFT", "KYC"</span>]</p>
-              <p><span class="prompt">04</span> <span class="code-key">tools</span> = [<span class="code-value">"Oracle SQL", "Jira"</span>]</p>
-              <p><span class="prompt">05</span> <span class="code-key">location</span> = <span class="code-value">"Ulaanbaatar, MN"</span></p>
-              <p class="terminal-status"><span class="prompt">06</span> <span class="cursor">›</span> Ready for next challenge<span class="blink">_</span></p>
-            </div>
+            <time>August 2022 — Present</time>
           </div>
-        </div>
-      </div>
 
-      <div class="hero-meta reveal">
-        <div><span>Салбар</span><strong>Банк & Санхүү</strong></div>
-        <div><span>Чиглэл</span><strong>Дижитал банк</strong></div>
-        <div><span>Төвлөрөл</span><strong>AML / CFT / KYC</strong></div>
-      </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="section-heading reveal">
-        <p class="section-index">02</p>
-        <div>
-          <p class="eyebrow">Ажлын туршлага</p>
-          <h2>Дижитал банкны ажиллагаа</h2>
-        </div>
-      </div>
-
-      <article class="experience-card reveal">
-        <div class="experience-top">
-          <div>
-            <p class="company">Капитрон банк</p>
-            <h3>Дижитал систем ашиглалтын мэргэжилтэн</h3>
-          </div>
-          <time>2022.08 — Одоог хүртэл</time>
-        </div>
-        <div class="experience-grid">
-          <p class="experience-lede">
-            Дижитал банкны системийн хэрэгжилт, хэрэглэгчийн интерфейс,
-            системийн алдааг илрүүлэх, тест хийх болон үйл ажиллагааны сайжруулалтд хамтран ажилласан.
-          </p>
-          <ul class="check-list">
-            <li>Бизнесийн шаардлагыг системийн шийдэл болон урсгалд хөрвүүлэх</li>
-            <li>Харилцагчийн бүртгэл, данс нээх, гүйлгээ, хэрэглэгчийн эрхийг судлах</li>
-            <li>Системийн алдаа, эрсдэл, доголдлыг илрүүлж, холбогдох нэгжид бүрдүүлэх</li>
-            <li>Системийн тест, хэрэглэгчийн хүлээн авах тест, нэвтрүүлэлтийн үйл явдалд оролцох</li>
-            <li>Oracle SQL ашиглан өгөгдлийн сангаас мэдээлэл гаргаж дүн шинжилгээ хийх</li>
-            <li>Дотоод системүүдийн мэдээлэл солилцооны механизмыг судлах</li>
-          </ul>
-        </div>
-      </article>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="section-heading reveal">
-        <p class="section-index">03</p>
-        <div>
-          <p class="eyebrow">Ур чадвар</p>
-          <h2>Банкны практик ба технологи</h2>
-        </div>
-      </div>
-
-      <div class="skills-grid">
-        <article class="skill-card reveal">
-          <span class="card-number">01</span>
-          <h3>Банк & Санхүү</h3>
-          <ul>
-            <li>Банкны бүтээгдэхүүн, үйлчилгээ</li>
-            <li>Харилцагчийн бүртгэл & KYC</li>
-            <li>Гүйлгээний эрхийн зохицуулалт</li>
-            <li>Үйл ажиллагааны эрсдэлийн тодорхойлолт</li>
+          <ul class="responsibility-list">
+            <li>Support digital banking operations and continuous system improvement.</li>
+            <li>Analyze business requirements and contribute to system requirement definitions.</li>
+            <li>Review digital banking products, customer onboarding, and service processes.</li>
+            <li>Analyze customer registration, transaction authorization, and access control.</li>
+            <li>Write Oracle SQL queries and analyze operational database information.</li>
+            <li>Participate in software testing, quality assurance, UAT, and release activities.</li>
+            <li>Monitor systems, investigate operational issues, and prepare documentation.</li>
+            <li>Collaborate with business and technical departments to resolve operational issues.</li>
           </ul>
         </article>
-        <article class="skill-card reveal">
-          <span class="card-number">02</span>
-          <h3>Мэдээллийн технологи</h3>
-          <ul>
-            <li>Oracle SQL</li>
-            <li>Өгөгдлийн дүн шинжилгээ</li>
-            <li>Jira & Trello</li>
-            <li>Програм хангамжийн тест & баримтжуулалт</li>
-          </ul>
-        </article>
-        <article class="skill-card reveal">
-          <span class="card-number">03</span>
-          <h3>Анализ & Хамтын ажиллагаа</h3>
-          <ul>
-            <li>Асуудал тодорхойлох, шийдвэрлэх</li>
-            <li>Аналитик, логик сэтгэлгээ</li>
-            <li>Бизнес ба техникийн баримт бичиг</li>
-            <li>Баг хоорондын хамтын ажиллагаа</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+      </section>
 
-    <section class="section compliance-section" id="compliance">
-      <div class="section-heading light reveal">
-        <p class="section-index">04</p>
-        <div>
-          <p class="eyebrow">Төвлөрсөн чиглэл</p>
-          <h2>Комплаенс ба эрсдэлийн хяналт</h2>
+      <section class="content-section competencies-section">
+        <div class="section-heading">
+          <span>03</span>
+          <h2>Key Competencies</h2>
         </div>
-      </div>
+        <div class="competency-grid">
+          <span>Banking Operations</span>
+          <span>Digital Banking</span>
+          <span>Business Analysis</span>
+          <span>Oracle SQL</span>
+          <span>Database Analysis</span>
+          <span>Software Testing</span>
+          <span>Operational Risk</span>
+          <span>Requirements Analysis</span>
+        </div>
+      </section>
 
-      <div class="compliance-grid reveal">
-        <div class="compliance-intro">
-          <p>
-            Банкны дижитал системийн практик туршлага, өгөгдлийн шинжилгээний чадвараа
-            комплаенсийн эрсдэл багасгах ажлын дагуу хөгжүүлэхийг зорьж байна.
-          </p>
+      <section class="content-section compliance-section">
+        <div class="section-heading">
+          <span>04</span>
+          <h2>Compliance Knowledge</h2>
         </div>
-        <div class="compliance-tags" aria-label="Комплаенсийн мэдлэг">
-          <span>AML / CFT</span>
-          <span>KYC</span>
-          <span>CDD</span>
-          <span>RBA</span>
-          <span>Санкцын хяналт</span>
-          <span>Сэжигтэй гүйлгээ</span>
-          <span>МЗА үйл ажиллагаа</span>
-          <span>FATF 40 зөвлөмж</span>
+        <div class="compliance-grid">
+          <div><i data-lucide="shield-check"></i><span>Anti-Money Laundering (AML)</span></div>
+          <div><i data-lucide="globe-2"></i><span>Countering Terrorism Financing (CFT)</span></div>
+          <div><i data-lucide="user-check"></i><span>Know Your Customer (KYC)</span></div>
+          <div><i data-lucide="clipboard-check"></i><span>Customer Due Diligence (CDD)</span></div>
+          <div><i data-lucide="scale"></i><span>Risk-Based Approach (RBA)</span></div>
+          <div><i data-lucide="scan-line"></i><span>Financial Sanctions Screening</span></div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section education-section" id="education">
-      <div class="education-grid">
-        <div class="section-heading reveal">
-          <p class="section-index">05</p>
-          <div>
-            <p class="eyebrow">Боловсрол</p>
-            <h2>Санхүүгийн менежмент</h2>
-          </div>
+      <section class="content-section objective-section">
+        <div class="section-heading">
+          <span>05</span>
+          <h2>Career Objective</h2>
         </div>
-        <article class="education-card reveal">
-          <time>2018 — 2022</time>
-          <h3>ОТГОНТЭНГЭР ИХ СУРГУУЛЬ</h3>
-          <p>Санхүүгийн менежмент</p>
-        </article>
-      </div>
-    </section>
-
-    <footer>
-      <div>
-        <p class="footer-name">Гансүх Гантулга</p>
-        <p>Compliance Analyst · Banking Operations · Digital Banking</p>
-      </div>
-      <div class="footer-links">
-        <a href="mailto:amainmoncap@gmail.com">Имэйл</a>
-        <a href="https://github.com/Amainmon" target="_blank" rel="noreferrer">GitHub ↗</a>
-        <button id="printButton" type="button">PDF хадгалах</button>
-      </div>
-    </footer>
-  </main>
+        <p>
+          To build a long-term career in banking compliance and risk management by applying banking
+          operations experience, analytical skills, and database knowledge to AML/CFT controls,
+          financial crime prevention, customer due diligence, sanctions screening, and operational
+          compliance improvement.
+        </p>
+      </section>
+    </main>
+  </article>
 
   <script src="script.js"></script>
 </body>
