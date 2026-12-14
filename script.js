@@ -223,7 +223,7 @@ function applyLanguage(language) {
   sectionTitles[0].textContent = text.summary;
   sectionTitles[1].textContent = text.experience;
   sectionTitles[2].textContent = text.competencies;
-  sectionTitles[3].textContent = text.compliance;
+  sectionTitles[3].textContent = text.compliance === "Комплаенсийн мэдлэг" ? "Комплаенс & Судалж буй мэдлэг" : text.compliance;
   sectionTitles[4].textContent = text.objective;
 
   const summaryParagraphs = document.querySelectorAll(".summary-section > p");
